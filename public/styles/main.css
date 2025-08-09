@@ -1,0 +1,163 @@
+.logo{
+    max-height: 150px;
+}
+
+.moto{
+    font-family: 'Merriweather', serif; /* or 'Poppins', sans-serif */
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #444;
+    margin-top: 0.3rem;
+    text-align: center;
+}
+
+.headerColor{
+    background-color: blanchedalmond;
+}
+
+.nav-link {
+    background-color: #5c3a21; /* Coconut brown */
+    color: #fefaf1 !important; /* Cream text */
+    border-radius: 25px;
+    padding: 8px 20px;
+    margin: 0 6px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.nav-link:hover {
+    background-color: #3e2716; /* Darker shade on hover */
+    color: #fff !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.center-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.coconut-btn {
+    background-color: #965A3E; /* Coconut brown */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.coconut-btn:hover {
+    background-color: #7b462f; /* Darker coconut brown on hover */
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Individual blog post card */
+.blog-item {
+    background: #fff8f2;
+    border: 1px solid #d2b48c;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+/* Headings inside blog post */
+.blog-item h2,
+.blog-item h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Button row for side-by-side buttons */
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Forms inside blog item */
+.blog-item form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Inputs and textarea */
+.blog-item input[type="text"],
+.blog-item textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+}
+
+/* Add section at bottom */
+.add-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+
+/* Blog Post Container */
+.blog-post {
+    background: #fffdf7;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/* Title with quote mark */
+.blog-title {
+    font-family: 'Merriweather', serif; /* Elegant serif font */
+    font-size: 1.8rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    color: #3e2723;
+}
+
+/* Big quote mark style */
+.quote-mark {
+    font-size: 3rem;
+    color: #c19a6b; /* coconut brown accent */
+    margin-right: 8px;
+    line-height: 1;
+}
+
+/* Blog content styling */
+.blog-content {
+    font-family: 'Open Sans', sans-serif; /* clean readable font */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-top: 8px;
+}

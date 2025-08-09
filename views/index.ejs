@@ -1,0 +1,70 @@
+<%- include("partials/header.ejs") %>
+
+<div class="content">
+    <% if (locals.title && locals.content && title.length > 0) { %>
+        <% for(let i = 0; i<title.length; i++) { %>
+
+            <div class="blog-item">
+                <% if (locals.editEnable && editIndex === i) { %>
+                    <form action="/save/<%= i %>" method="POST" class="edit-form">
+                        <label for="blogTitle">Blog Title:</label>
+                        <input type="text" id="blogTitle" name="blogTitle" value="<%= title[i] %>" required>
+                        
+                        <label for="blogContent">Blog Content:</label>
+                        <textarea id="blogContent" name="blogContent" required><%= content[i] %></textarea>
+                        
+                        <div class="button-row">
+                            <button class="coconut-btn" type="submit">Save</button>
+                            <form action="/cancel" method="POST">
+                                <button class="coconut-btn" type="submit">Cancel</button>
+                            </form>
+                        </div>
+                    </form>
+                <% } else { %>
+                    <div class="blog-post">
+                        <h2 class="blog-title"><span class="quote-mark">“</span><%= title[i] %></h2>
+                        <p class="blog-content"><%= content[i] %></p>
+
+                        <div class="button-row">
+                            <form action="/delete/<%= i %>" method="POST">
+                                <button class="coconut-btn" type="submit">Delete</button>
+                            </form>
+                            <form action="/edit/<%= i %>" method="POST">
+                                <button class="coconut-btn" type="submit">Edit</button>
+                            </form>
+                        </div>
+                    </div>
+                <% } %>
+            </div>
+
+        <% } %>
+    <% } %>
+</div>
+
+<!-- Add Blog Section -->
+<div class="add-section">
+    <% if (locals.addStory) { %>
+        <form action="/publish" method="POST" class="blog-item">
+            <label for="blogTitle">Blog Title:</label>
+            <input type="text" id="blogTitle" name="blogTitle" required>
+
+            <label for="blogContent">Blog Content:</label>
+            <textarea id="blogContent" name="blogContent" required></textarea>
+            <button class="coconut-btn" type="submit">Publish</button>
+        </form>
+
+        <form action="/cancel" method="POST">
+            <button class="btn btn-primary rounded-circle p-2 lh-1 coconut-btn" type="submit"> 
+              <img src="images/icons/x-lg.svg" alt="cross button" height="20">
+            </button>
+        </form>
+    <% } else { %>
+        <form action="/addBlogButton" method="POST" class="center-btn">
+            <button class="coconut-btn" type="submit">Add your Story</button>
+        </form>
+    <% } %>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<%- include("partials/footer.ejs") %>

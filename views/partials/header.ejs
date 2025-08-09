@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaya & Charcha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="/styles/main.css" >
+</head>
+<body>
+    <header class="d-flex flex-wrap justify-content-center py-4 mb-4 headerColor"> 
+        <div class="d-flex flex-column align-items-center me-md-auto">
+        <a href="/" class="d-flex align-items-center mb-md-0 link-body-emphasis text-decoration-none"> 
+            <img class="logo" src="/images/logo.png" alt="brand logo" />
+        </a> 
+    </div> 
+        
+        <ul class="nav nav-pills align-items-center"> 
+            <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link">Traditions</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link">Explore Kerala</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link">Culture</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link">About</a></li> 
+        </ul>
+        
+    </header>
+<section class="moto-container text-center py-3">
+  <blockquote class="moto">
+    “Brewing Conversations from Kerala’s Heart”
+  </blockquote>
+</section>
+
+<div id="keralaCarousel" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="3000">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#keralaCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#keralaCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#keralaCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <!-- Carousel Inner (Slides) -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/images/travel/travel-1.jpg" class="d-block w-100" alt="Kerala Backwaters">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Backwaters of Kerala</h5>
+        <p>Experience the serene beauty of Alappuzha.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/images/culture/culture-3.jpg" class="d-block w-100" alt="Kathakali">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Kathakali</h5>
+        <p>Traditional dance drama of Kerala.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/images/culture/culture-2.jpg" class="d-block w-100" alt="Tea plantations">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Munnar Tea Gardens</h5>
+        <p>Breathtaking hills of Idukki.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#keralaCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#keralaCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
